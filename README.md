@@ -2,11 +2,17 @@
 
 Type, move the cursor and click by moving one hand in front of a webcam. A second script reads American Sign Language letters from the same camera. GestureSync tracks the hand with MediaPipe, draws a keyboard over the camera view and sends the input to your computer through PyAutoGUI. No gloves, sensors or special hardware.
 
-![Virtual keyboard drawn over the webcam view, with hand landmarks tracked](docs/images/virtual_keyboard.png)
+![GestureSync running beside a music player, with the hand tracked and the volume bar showing](docs/images/music_control.png)
 
-*Screenshot from the project paper. The current window also shows two counters at the top.*
+*GestureSync running next to a music player. Music gestures were part of the version shown in the paper and are not in the code here yet.*
 
 **[Read the paper (PDF)](docs/GestureSync_paper.pdf)**
+
+## Screenshots
+
+| Windows 11 | macOS |
+|---|---|
+| ![Virtual keyboard on Windows 11](docs/images/virtual_keyboard.png) | ![Virtual keyboard on macOS](docs/images/virtual_keyboard_macos.png) |
 
 ## What's in the repo
 
@@ -59,7 +65,17 @@ It covers 24 letters. J and Z are left out because signing them involves movemen
 
 Press Esc to quit.
 
+## Gestures from the paper
+
+<img src="docs/images/gesture_chart.jpg" alt="Six hand gestures: volume up, mouse point to right, mouse point to left, swipe left or right track, play or pause, volume down" width="600">
+
+This chart shows the full gesture set from the paper, including music. For what the current code responds to, see [Keyboard and mouse controls](#keyboard-and-mouse-controls).
+
 ## How it works
+
+![Flow from the paper: initialize libraries, detect hand and landmarks, control mouse, control media, display keyboard and gestures](docs/images/methodology.png)
+
+*Design from the paper. The media step is not in the code here yet.*
 
 **Keyboard and mouse**
 
